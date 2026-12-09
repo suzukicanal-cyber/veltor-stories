@@ -2,21 +2,13 @@
   "bot_rights": {
     "status": "member",
     "can_delete_messages": null,
-    "checked": "2026-12-09T07:14:52+00:00"
+    "checked": "2026-12-09T22:35:21+00:00"
   },
   "service_seen": [
+    "boost_added",
     "new_chat_members"
   ],
   "boost": [
-    {
-      "id": 8975,
-      "ok": false,
-      "error": "HTTP Error 400: Bad Request"
-    },
-    {
-      "id": 8998,
-      "ok": true
-    },
     {
       "id": 8999,
       "ok": false,
@@ -101,6 +93,16 @@
     },
     {
       "id": 12602,
+      "ok": false,
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "id": 12871,
+      "ok": false,
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "id": 12872,
       "ok": false,
       "error": "HTTP Error 400: Bad Request"
     }
